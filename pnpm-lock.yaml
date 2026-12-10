@@ -200,17 +200,17 @@ importers:
         specifier: 1.32.2
         version: 1.32.2(zod@4.6.7)
       '@tryghost/mg-json':
-        specifier: 0.23.8
-        version: 0.23.8
+        specifier: 0.23.9
+        version: 0.23.9
       '@tryghost/mg-medium-export':
-        specifier: 0.28.8
-        version: 0.28.8(@types/node@26.6.11)(bare-buffer@3.7.3)(debug@4.4.3)
+        specifier: 0.28.9
+        version: 0.28.9(@types/node@26.6.11)(bare-buffer@3.7.3)(debug@4.4.3)
       '@tryghost/mg-substack':
-        specifier: 2.7.0
-        version: 2.7.0(@types/node@26.6.11)(bare-buffer@3.7.3)(debug@4.4.3)
+        specifier: 2.8.0
+        version: 2.8.0(@types/node@26.6.11)(bare-buffer@3.7.3)(debug@4.4.3)
       '@tryghost/mg-wp-xml':
-        specifier: 0.18.8
-        version: 0.18.8(@types/node@26.6.11)(bare-buffer@3.7.3)(debug@4.4.3)
+        specifier: 0.18.9
+        version: 0.18.9(@types/node@26.6.11)(bare-buffer@3.7.3)(debug@4.4.3)
       '@tryghost/string':
         specifier: 0.3.10
         version: 0.3.10
@@ -1990,41 +1990,41 @@ packages:
   '@tryghost/kg-utils@1.1.10':
     resolution: {integrity: sha512-/Z53JXt5xpgveNDhrKhrYWtuFXoen8eKNMlOBDedt5QIsApbGw7CxRK1ajMEX8ACZ0YiYTjgaDlIRLEn5Svv/Q==}
 
-  '@tryghost/mg-clean-html@0.13.8':
-    resolution: {integrity: sha512-bwZiz9nCuK1mqVziLbFNGmHMmQaKKSjnuE0fzRTZf3M9hKgGd6glaHihI/XjUpxWY6r//2t1aK0yFLqNbl4emQ==}
+  '@tryghost/mg-clean-html@0.13.9':
+    resolution: {integrity: sha512-XrYThqD/EuNs6S5SkvHpk2Bhm28kzrcXg1XHivvHgscKnzLP3HPZ+2Kc78YGj/6Yg8tWvj5vhfpr6BDkEvLFxw==}
 
-  '@tryghost/mg-context@0.12.8':
-    resolution: {integrity: sha512-AW/RFU+wYFWJdPQuhOH5tezr6nlaVgaJwv6SxumiaXVCmDuIc3JgsK1eAlfk6mbd2Jywjkq0WpD2+G4Kq/uB8g==}
+  '@tryghost/mg-context@0.12.9':
+    resolution: {integrity: sha512-oPjlGZVG8sRYMt5GUZfixZX+r2dPL5Dwtopl2kMCvRcXPolYRF1WOreIHgkrDleJDUkRLwoQ59JNrAaf/iy2xA==}
 
-  '@tryghost/mg-fs-utils@0.27.8':
-    resolution: {integrity: sha512-jj4+dxnOB9F+vA7zSci2vVnCxSftnruSh0L1G6Pn41komXwtcW072cz4P0wLigDeOco4QbdcPXFckWPK5tKhMQ==}
+  '@tryghost/mg-fs-utils@0.27.9':
+    resolution: {integrity: sha512-dx/a0inXmqZxjC6AqoAGPejDJPflrNwD06Icn4KvXm4bge9i6dpfd6AjtB4KI3V5RSJ2ac0u8PJXtKWWJpG6Cw==}
 
-  '@tryghost/mg-ghost-authors@0.11.8':
-    resolution: {integrity: sha512-efqt8tObvJRMeX0WBRP8cTVx1nILKOu2TckBfQTRIs9y0q3f+J4wCAY3FWJywNZfkTxeTuxqwEwb2EhIhu1B6w==}
+  '@tryghost/mg-ghost-authors@0.11.9':
+    resolution: {integrity: sha512-WM9tlbliJWZP6Tx6P8z3GXN6BsFKVLYzCEgI5l/1RLlRlwftp4kGVv+mRf2MmyJc2Kmjj3zttPVyB3/vdow4vw==}
 
-  '@tryghost/mg-json@0.23.8':
-    resolution: {integrity: sha512-CaGjKyTgT87jVc8MIK9vxQNLNyFUJTZ7dAlQWFSeeG78kYkiydl4IEmrDUgQO8o10syXnXXdA4ZGJcr+EHz1FQ==}
+  '@tryghost/mg-json@0.23.9':
+    resolution: {integrity: sha512-vdkea2ZVwq/+hsbcoaDgs6HTwAe/UQOi03vqM3NEpQXwdC41KTmycGVtFxRjHCAaCqXpuf8ITePGFvgjnxC1ew==}
 
-  '@tryghost/mg-medium-export@0.28.8':
-    resolution: {integrity: sha512-e5zoD1FBZlhVS9k176f4O9bH58vdiknjudwQ+qbaqk+KEnBckQ4fzAeNO8XdGY/YnvZKyadLhmQMUGK5W9Fu5w==}
+  '@tryghost/mg-medium-export@0.28.9':
+    resolution: {integrity: sha512-UZbBk7xnle5uVGi7iBpzDJeEAUtWm5mTA/knCrUujNrjyUjQgzKF9Br64S+5PMt8+89szX6B9wVYEwZk7FPIWA==}
 
-  '@tryghost/mg-shortcodes@0.13.8':
-    resolution: {integrity: sha512-KxiS1gI4PW7jArfOOTS1WsAYRauDGaLzerlIU2xXczEY3NBlJIadEuANhk0JwOym06R+hjVjQyJxGExiy8gCYw==}
+  '@tryghost/mg-shortcodes@0.13.9':
+    resolution: {integrity: sha512-WrDL6+UefCFIsESvjlnDLa1jDwSREA4l6PJpnAD1nH9PAFJ8WgfGUT1Y0lanZ/2qKdy+i0k5KPjhu2pcotx5TQ==}
 
-  '@tryghost/mg-substack@2.7.0':
-    resolution: {integrity: sha512-lM2ZJok2N8xRyjTXQDea1huC7YtkbUZ0aM0CZ/HaC2pFjLzAuu8ut7Np9haye3/UEn1qUOqxJdo3SSY5wKlCYw==}
+  '@tryghost/mg-substack@2.8.0':
+    resolution: {integrity: sha512-kuFFliRju2lUGPX+V4qhm+nJMKOClb4asJ0DmdXSn9eL+PwW1CrozYTGX+oks2az6srBPJR24wxHKCmn37V3pg==}
 
-  '@tryghost/mg-utils@0.12.8':
-    resolution: {integrity: sha512-NGdy/leHA5PK8Dp+oR1ZQQIblYn0cl2yaGhzquMwTniQi1Kkyl8NKd5pa/S5iI2xrX+jAR8nMlVwgOmXlE8i4Q==}
+  '@tryghost/mg-utils@0.12.9':
+    resolution: {integrity: sha512-hGx8OadqZ5ML0QGAxqOw7SxCSRge5Xrl9+Qlqhj9HBQjNcbBZkv3nJXbrriLNm51HiILGtCPH/dumSFSDDj9vA==}
 
-  '@tryghost/mg-webscraper@0.20.8':
-    resolution: {integrity: sha512-yEuD9Gp5Rf22/VjqUu0yp9ClYuMd2wDnuKUUDG4H810EKZxxejclHOzRaN+9cvf8XXn27zdRpcCXmFqfLCUxLg==}
+  '@tryghost/mg-webscraper@0.20.9':
+    resolution: {integrity: sha512-reyqFHiP2MgihfW3F0GHnUlZDOOWm/fF1zQKaW12VhOywzv5omrymHdx9fSkExpV+oeCgwRHTJ3zRORyk6BJ0w==}
 
-  '@tryghost/mg-wp-api@0.24.8':
-    resolution: {integrity: sha512-nxI/QoW1OCOZsPnL2hYvPDM6kATVDuiREITeQbWPhcBMs4/L/0cGUQKadw+oEqYEYwWzQGpQ/NHbtKpbswKvyw==}
+  '@tryghost/mg-wp-api@0.24.9':
+    resolution: {integrity: sha512-BTywDZxfB53v+I++1JKxbDI+imADOeCxHxFxyYvNwyhIdI+cWV8TIFmevu/qnQAZgcfhA6UQ7/PJ7cDh3/w16w==}
 
-  '@tryghost/mg-wp-xml@0.18.8':
-    resolution: {integrity: sha512-oNnZU0HZIkYeKOv/nm1Kil4xghSkZoyVWWgjKWxZ5wuHF9fDMoPVGB3sSKj257eyBbzQeZ2n+qZyJfDDoT8E0w==}
+  '@tryghost/mg-wp-xml@0.18.9':
+    resolution: {integrity: sha512-EsAAOYOIgnPzoYQFS9HMjdZxceHVbbwpEWjYhLeMmFl1hV7EeyFYauvzSLm9V+mFVoxAfRgjcprQBtUW3xDeNA==}
 
   '@tryghost/mongo-knex@0.12.0':
     resolution: {integrity: sha512-UCPLP4p4Owfq1yZU1aHp5DfHGtC173b1Lnr8WFW7UvuVsrAEKMTgauDp+VSyhADpaqv0Gq8xQrNG/TgAAFTARA==}
@@ -3863,8 +3863,8 @@ packages:
   scrape-it-core@1.0.2:
     resolution: {integrity: sha512-gXtUSsL/ikNMTz1678Bge++kfuV0o2fGtkMB+tRO2+J9fyZBkjvFJqjbAFYjb9SHsgb0hT0v0nWa3MVk0rvhsA==}
 
-  scrape-it@6.1.17:
-    resolution: {integrity: sha512-hgwMf4d0fpM2oqPekerooOmbyuT7sVYLbGRr9j0uI7pbyAQYWaQTwDxj1ivtEAJILjePOXImN2DeF+LTL8/RVg==}
+  scrape-it@6.1.18:
+    resolution: {integrity: sha512-wVymgr62A/NP2GmIlIhfjONTSjP3Zi6tHkWS9Ayf4MjZB6w64FrfDmUU5AFBInHTxqSEShBOkCKDB98uy4tDcw==}
 
   selderee@0.12.0:
     resolution: {integrity: sha512-b1YMh3+DHZp59DLna3qVwQ5iOla/nrI6mLBNW02XxU77M3046Df6VLkoaJyFz20VsGIG5kkp+FK0kg4K4HnUFw==}
@@ -5839,16 +5839,16 @@ snapshots:
     dependencies:
       semver: 7.8.5
 
-  '@tryghost/mg-clean-html@0.13.8':
+  '@tryghost/mg-clean-html@0.13.9':
     dependencies:
-      '@tryghost/mg-utils': 0.12.8
+      '@tryghost/mg-utils': 0.12.9
       escape-string-regexp: 5.0.0
       style-to-object: 2.0.2
     transitivePeerDependencies:
       - canvas
       - supports-color
 
-  '@tryghost/mg-context@0.12.8':
+  '@tryghost/mg-context@0.12.9':
     dependencies:
       '@tryghost/errors': 3.4.8
       '@tryghost/string': 0.3.10
@@ -5856,7 +5856,7 @@ snapshots:
       typescript: 7.0.2
       zod: 4.6.7
 
-  '@tryghost/mg-fs-utils@0.27.8(@types/node@26.6.11)(bare-buffer@3.7.3)':
+  '@tryghost/mg-fs-utils@0.27.9(@types/node@26.6.11)(bare-buffer@3.7.3)':
     dependencies:
       '@tryghost/errors': 3.4.8
       '@tryghost/image-transform': 1.4.19(@types/node@26.6.11)
@@ -5876,7 +5876,7 @@ snapshots:
       - react-native-b4a
       - supports-color
 
-  '@tryghost/mg-ghost-authors@0.11.8(debug@4.4.3)':
+  '@tryghost/mg-ghost-authors@0.11.9(debug@4.4.3)':
     dependencies:
       '@tryghost/admin-api': 1.14.16(debug@4.4.3)
       '@tryghost/errors': 3.4.8
@@ -5884,9 +5884,9 @@ snapshots:
       - debug
       - supports-color
 
-  '@tryghost/mg-json@0.23.8':
+  '@tryghost/mg-json@0.23.9':
     dependencies:
-      '@tryghost/mg-utils': 0.12.8
+      '@tryghost/mg-utils': 0.12.9
       '@tryghost/string': 0.3.10
       bson-objectid: 2.0.4
       html-entities: 2.6.0
@@ -5895,12 +5895,12 @@ snapshots:
       - canvas
       - supports-color
 
-  '@tryghost/mg-medium-export@0.28.8(@types/node@26.6.11)(bare-buffer@3.7.3)(debug@4.4.3)':
+  '@tryghost/mg-medium-export@0.28.9(@types/node@26.6.11)(bare-buffer@3.7.3)(debug@4.4.3)':
     dependencies:
-      '@tryghost/mg-context': 0.12.8
-      '@tryghost/mg-fs-utils': 0.27.8(@types/node@26.6.11)(bare-buffer@3.7.3)
-      '@tryghost/mg-ghost-authors': 0.11.8(debug@4.4.3)
-      '@tryghost/mg-utils': 0.12.8
+      '@tryghost/mg-context': 0.12.9
+      '@tryghost/mg-fs-utils': 0.27.9(@types/node@26.6.11)(bare-buffer@3.7.3)
+      '@tryghost/mg-ghost-authors': 0.11.9(debug@4.4.3)
+      '@tryghost/mg-utils': 0.12.9
       '@tryghost/string': 0.3.10
       simple-dom: 1.4.0
     transitivePeerDependencies:
@@ -5912,15 +5912,15 @@ snapshots:
       - react-native-b4a
       - supports-color
 
-  '@tryghost/mg-shortcodes@0.13.8': {}
+  '@tryghost/mg-shortcodes@0.13.9': {}
 
-  '@tryghost/mg-substack@2.7.0(@types/node@26.6.11)(bare-buffer@3.7.3)(debug@4.4.3)':
+  '@tryghost/mg-substack@2.8.0(@types/node@26.6.11)(bare-buffer@3.7.3)(debug@4.4.3)':
     dependencies:
       '@tryghost/debug': 2.3.23
-      '@tryghost/mg-context': 0.12.8
-      '@tryghost/mg-fs-utils': 0.27.8(@types/node@26.6.11)(bare-buffer@3.7.3)
-      '@tryghost/mg-ghost-authors': 0.11.8(debug@4.4.3)
-      '@tryghost/mg-utils': 0.12.8
+      '@tryghost/mg-context': 0.12.9
+      '@tryghost/mg-fs-utils': 0.27.9(@types/node@26.6.11)(bare-buffer@3.7.3)
+      '@tryghost/mg-ghost-authors': 0.11.9(debug@4.4.3)
+      '@tryghost/mg-utils': 0.12.9
       '@tryghost/string': 0.3.10
       escape-string-regexp: 5.0.0
       he: 2.0.0
@@ -5936,7 +5936,7 @@ snapshots:
       - react-native-b4a
       - supports-color
 
-  '@tryghost/mg-utils@0.12.8':
+  '@tryghost/mg-utils@0.12.9':
     dependencies:
       '@tryghost/kg-default-cards': 10.3.12
       fast-xml-parser: 5.12.1
@@ -5946,26 +5946,26 @@ snapshots:
       - canvas
       - supports-color
 
-  '@tryghost/mg-webscraper@0.20.8(debug@4.4.3)':
+  '@tryghost/mg-webscraper@0.20.9(debug@4.4.3)':
     dependencies:
       '@tryghost/errors': 3.4.8
       '@tryghost/string': 0.3.10
       omit-empty: 1.0.0
-      scrape-it: 6.1.17(debug@4.4.3)
+      scrape-it: 6.1.18(debug@4.4.3)
     transitivePeerDependencies:
       - debug
       - supports-color
 
-  '@tryghost/mg-wp-api@0.24.8(@types/node@26.6.11)(bare-buffer@3.7.3)(debug@4.4.3)':
+  '@tryghost/mg-wp-api@0.24.9(@types/node@26.6.11)(bare-buffer@3.7.3)(debug@4.4.3)':
     dependencies:
       '@tryghost/errors': 3.4.8
-      '@tryghost/mg-clean-html': 0.13.8
-      '@tryghost/mg-context': 0.12.8
-      '@tryghost/mg-fs-utils': 0.27.8(@types/node@26.6.11)(bare-buffer@3.7.3)
-      '@tryghost/mg-ghost-authors': 0.11.8(debug@4.4.3)
-      '@tryghost/mg-shortcodes': 0.13.8
-      '@tryghost/mg-utils': 0.12.8
-      '@tryghost/mg-webscraper': 0.20.8(debug@4.4.3)
+      '@tryghost/mg-clean-html': 0.13.9
+      '@tryghost/mg-context': 0.12.9
+      '@tryghost/mg-fs-utils': 0.27.9(@types/node@26.6.11)(bare-buffer@3.7.3)
+      '@tryghost/mg-ghost-authors': 0.11.9(debug@4.4.3)
+      '@tryghost/mg-shortcodes': 0.13.9
+      '@tryghost/mg-utils': 0.12.9
+      '@tryghost/mg-webscraper': 0.20.9(debug@4.4.3)
       '@tryghost/string': 0.3.10
       html-to-text: 10.0.1
       simple-dom: 1.4.0
@@ -5980,14 +5980,14 @@ snapshots:
       - react-native-b4a
       - supports-color
 
-  '@tryghost/mg-wp-xml@0.18.8(@types/node@26.6.11)(bare-buffer@3.7.3)(debug@4.4.3)':
+  '@tryghost/mg-wp-xml@0.18.9(@types/node@26.6.11)(bare-buffer@3.7.3)(debug@4.4.3)':
     dependencies:
       '@tryghost/errors': 3.4.8
-      '@tryghost/mg-context': 0.12.8
-      '@tryghost/mg-fs-utils': 0.27.8(@types/node@26.6.11)(bare-buffer@3.7.3)
-      '@tryghost/mg-ghost-authors': 0.11.8(debug@4.4.3)
-      '@tryghost/mg-utils': 0.12.8
-      '@tryghost/mg-wp-api': 0.24.8(@types/node@26.6.11)(bare-buffer@3.7.3)(debug@4.4.3)
+      '@tryghost/mg-context': 0.12.9
+      '@tryghost/mg-fs-utils': 0.27.9(@types/node@26.6.11)(bare-buffer@3.7.3)
+      '@tryghost/mg-ghost-authors': 0.11.9(debug@4.4.3)
+      '@tryghost/mg-utils': 0.12.9
+      '@tryghost/mg-wp-api': 0.24.9(@types/node@26.6.11)(bare-buffer@3.7.3)(debug@4.4.3)
       '@tryghost/string': 0.3.10
       html-entities: 2.6.0
       markdown-it: 15.0.3
@@ -8080,7 +8080,7 @@ snapshots:
       obj-def: 1.0.10
       typpy: 2.4.0
 
-  scrape-it@6.1.17(debug@4.4.3):
+  scrape-it@6.1.18(debug@4.4.3):
     dependencies:
       assured: 1.0.16
       cheerio: 1.2.0
