@@ -212,8 +212,8 @@ importers:
         specifier: 0.18.9
         version: 0.18.9(@types/node@26.6.11)(bare-buffer@3.7.3)(debug@4.4.3)
       '@tryghost/string':
-        specifier: 0.3.10
-        version: 0.3.10
+        specifier: 0.3.11
+        version: 0.3.11
       chalk:
         specifier: 6.0.1
         version: 6.0.1
@@ -2046,6 +2046,9 @@ packages:
 
   '@tryghost/string@0.3.10':
     resolution: {integrity: sha512-bXf8EWBujR0Vvz3DwWK61VfDG7XcIq0j4++mTLnKjS05HgojeqYyM3g7iF3YvFjkytPaVVfNS7jmdpZL3LTn0Q==}
+
+  '@tryghost/string@0.3.11':
+    resolution: {integrity: sha512-R8JuOo944LN07d+xLwM2OmJWtX8oBxXumlbd8XiWzkmZPxu7RgRUuJ4seUvzpHty7ZKuHOmQRCglJKXovJG8rQ==}
 
   '@tryghost/string@0.3.9':
     resolution: {integrity: sha512-4ngm0f7lvnPgE6mmCavyeHeFxIwkZIhT+LXT/7Tccp9VT3IbLKwigEirI8ccjJltWc0x7ADmb55x3aDo2x3CLA==}
@@ -6037,6 +6040,10 @@ snapshots:
       find-root: 1.1.0
 
   '@tryghost/string@0.3.10':
+    dependencies:
+      unidecode: 1.1.0
+
+  '@tryghost/string@0.3.11':
     dependencies:
       unidecode: 1.1.0
 
