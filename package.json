@@ -58,7 +58,7 @@
   },
   "devDependencies": {
     "@types/markdown-it": "14.2.0",
-    "@types/node": "26.6.11",
+    "@types/node": "26.6.12",
     "@types/react": "19.3.3",
     "@vitest/coverage-v8": "5.1.2",
     "oxfmt": "0.82.0",
