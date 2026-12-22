@@ -37,7 +37,7 @@
   },
   "dependencies": {
     "@jq-tools/jq": "0.0.11",
-    "@modelcontextprotocol/sdk": "1.32.2",
+    "@modelcontextprotocol/sdk": "1.32.3",
     "@tryghost/mg-json": "0.23.11",
     "@tryghost/mg-medium-export": "0.28.11",
     "@tryghost/mg-substack": "2.10.0",
